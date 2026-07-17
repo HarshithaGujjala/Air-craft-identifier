@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aircraft AI System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="background">
+
+    <div class="login-card">
+
+        <div class="logo">
+            ✈
+        </div>
+
+        <h1>Aircraft AI Vision</h1>
+        <p>Intelligent Aircraft Component Inspection System</p>
+
+        <form action="/login" method="POST">
+
+            <div class="input-box">
+                <input type="text" name="username" required>
+                <label>Username</label>
+            </div>
+
+            <div class="input-box">
+                <input type="password" name="password" required>
+                <label>Password</label>
+            </div>
+
+            <button type="submit">
+                Login
+            </button>
+
+        </form>
+
+        <span>AI Powered Inspection Platform</span>
+
+    </div>
+
+</div>
+
+</body>
+</html>
